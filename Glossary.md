@@ -1,6 +1,6 @@
-Fn: Functionality
-Rq: Requirement
-Ac: Acceptance Criteria
-Cn: Condition
-Er: Expected Result
-Ts: Test Result
+1. Fn: Functionality
+2. Rq: Requirement
+3. Ac: Acceptance Criteria
+4. Cn: Condition
+5. Er: Expected Result
+6. Ts: Test Result
