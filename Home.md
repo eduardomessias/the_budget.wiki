@@ -10,6 +10,6 @@ A budget should be the financial goal tracking of a budgeting period. A budgetin
 
 It should not be possible for two different budgets to co-exist for one single user in the same budgeting period. In other words, two different budgets can not overlap. That's because it makes no sense to use the same source of income or expense in two different financial goals, knowing they will impact each other's achievement.
 
-[Check out the code of this requirement.](https://github.com/eduardomessias/the_budget/tree/rq1-budget-overlapping)
+_[Check out the code of this requirement.](https://github.com/eduardomessias/the_budget/tree/rq1-budget-overlapping)_
 
 
