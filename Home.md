@@ -4,7 +4,9 @@ Welcome to the wiki of this repository, where you can find all the details of ev
 
 [Project Glossary](https://github.com/eduardomessias/the_budget/wiki/Glossary)
 
-## Rq1: Budget overlapping
+## Requirements
+
+### Rq1: Budget overlapping
 
 A budget should be the financial goal tracking of a budgeting period. A budgeting period is a calendar period with start and end dates.
 
