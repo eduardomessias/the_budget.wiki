@@ -14,4 +14,16 @@ It should not be possible for two different budgets to co-exist for one single u
 
 _[Check out the code of this requirement.](https://github.com/eduardomessias/the_budget/tree/rq1-budget-overlapping)_
 
+### Rq2: Budget overall balance
+
+A budget overall balance is dynamic and it is composed by the sum of the amounts of its entries, both incomes and expenses.
+
+- Ac1: The balance is the result of a sum operation.
+- Ac2: The sum operation should consider only valid entries.
+    - Cn1: Expense amount is negative
+    - Cn2: Budget entry is not deleted
+
+
+
+
 
