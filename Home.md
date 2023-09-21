@@ -23,6 +23,13 @@ A budget overall balance is dynamic and it is composed by the sum of the amounts
     - Cn1: Expense amount is negative
     - Cn2: Budget entry is not deleted
 
+_[Check out the code of this requirement.](https://github.com/eduardomessias/the_budget/tree/rq2-budget-overall-balance)_
+
+### Rq3: Current active budget
+
+The current active budget is the one - compared to the others - which its budgeting period overlaps the current calendar date.
+
+_[Check out the code of this requirement.](https://github.com/eduardomessias/the_budget/tree/rq3-current-active-budget)_
 
 
 
