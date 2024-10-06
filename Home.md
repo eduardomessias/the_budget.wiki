@@ -31,6 +31,10 @@ The current active budget is the one - compared to the others - which its budget
 
 _[Check out the code of this requirement.](https://github.com/eduardomessias/the_budget/tree/rq3-current-active-budget)_
 
+### Rq4: Category
+
+The category represents a budgeting category and it is composed by a name and the amount. The user can define one or more categories, and he can associate an entry to it.
+
 
 
 
