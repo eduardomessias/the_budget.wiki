@@ -35,6 +35,10 @@ _[Check out the code of this requirement.](https://github.com/eduardomessias/the
 
 The category represents a budgeting category and it is composed by a name and the amount. The user can define one or more categories, and he can associate an entry to it.
 
+### Rq5: Distance from target
+
+The distance between the active budget overall balance and the goal it intends to achieve is what we call the "distance from target". This property should always be in the perspective of the user, which means to be visible and well indicated.
+
 
 
 
