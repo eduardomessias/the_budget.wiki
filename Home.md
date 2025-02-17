@@ -41,7 +41,11 @@ The distance between the active budget overall balance and the goal it intends t
 
 ### Rq6: Export budget
 
-The budget can be exported to a readable format like a CSV file. If the user decides to maintain budget on their own, we must enable them to.
+The budget can be exported to a readable format like a CSV file. If the user decides to maintain budgets backup on their own, we must enable them to.
+
+### Rq7: Import budget
+
+Given it must be possible to export a budget to a CSV file, the option to import a CSV file and rebuild a budget from it must also be possible.
 
 
 
