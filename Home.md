@@ -39,6 +39,10 @@ The category represents a budgeting category and it is composed by a name and th
 
 The distance between the active budget overall balance and the goal it intends to achieve is what we call the "distance from target". This property should always be in the perspective of the user, which means to be visible and well indicated.
 
+### Rq6: Export budget
+
+The budget can be exported to a readable format like a CSV file. If the user decides to maintain budget on their own, we must enable them to.
+
 
 
 
